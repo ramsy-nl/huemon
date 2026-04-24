@@ -1,0 +1,5 @@
+/huemon
+/data/
+/config.json
+*.log
+.claude/

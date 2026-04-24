@@ -1,0 +1,7 @@
+{
+  "poll_interval_seconds": 30,
+  "bridges": [
+    { "name": "Woonkamer", "ip": "10.0.20.159", "app_key": "" },
+    { "name": "Slaapkamer", "ip": "10.0.20.246", "app_key": "" }
+  ]
+}
